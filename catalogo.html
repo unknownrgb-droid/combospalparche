@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Catalog | Combos Pa'l Parche</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="catalogo.css">
+  <link rel="stylesheet" href="catalogo-theme.css">
+</head>
+<body>
+  <header class="site-header"><div class="nav-wrap"><a class="brand" href="index.html"><img src="img/logo.png" alt="Logo Combos Pa'l Parche"><span>Combos<br>Pa'l Parche</span></a><button class="menu-toggle" aria-label="Abrir menú">☰</button><nav class="nav-links"><a href="index.html">Home</a><a class="active" href="catalogo.html">Catalog</a><a href="combos.html">Combos</a><a href="blog.html">Blog</a><a href="index.html#nosotros">About us</a><a href="index.html#contacto">Contact</a><a class="nav-cta" href="admin.html">Admin login</a></nav></div></header>
+  <main>
+    <section class="catalog-hero"><div class="container catalog-hero-inner"><div><div class="eyebrow">Todo para tu próximo parche</div><h1 class="display">Elige tu<br><em>favorito.</em></h1><p class="section-copy">Frozen flavor, instant fun. Productos listos para cocinar, compartir y disfrutar donde sea.</p></div><div class="catalog-hero-icon" aria-hidden="true">🥟</div></div></section>
+    <section class="container catalog-section"><div class="catalog-topline"><div><div class="eyebrow">Mecato por categoría</div><h2 class="section-title">Todos los productos</h2></div><p>Delivery in Bogotá within 24 hours.</p></div><div class="catalog-tools"><input id="searchInput" class="search-bar" type="search" placeholder="Buscar empanadas, arepas..." aria-label="Buscar productos"><div class="catalog-filters"><button class="filter-btn active" data-filter="todos">All products</button><a class="filter-btn" href="combos.html">Combos</a><button class="filter-btn" data-filter="tradicionales">Promotions</button><button class="filter-btn" data-filter="empanadas">Empanadas</button></div></div><div class="product-grid catalog-grid" id="catalogo-container"></div><div class="pagination" id="pagination"></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span><strong>Combos Pa'l Parche</strong> · Snacks that make the party.</span><span>Delivery in Bogotá within 24 hours.</span></div></footer><div class="cart-bar" id="cartBar"><span id="cartSummary">0 productos</span><button id="checkoutBtn">Pedir por WhatsApp →</button></div><button class="whatsapp-btn" onclick="openWhatsApp()">💬 Pedir</button><script src="script.js"></script><script src="catalogo.js"></script>
+</body>
+</html>
